@@ -20,7 +20,16 @@ the phone does it with standard Android features.
 Safety rules built in: nothing is sent without a yes, calls to numbers not in your contacts need a yes,
 and emergency numbers never go through the AI.
 
-## Run it on your phone
+## Install without Android Studio
+
+Every push to `main` builds the app on GitHub (Actions tab › latest "Build APK" run › Artifacts › `ai-phone-apk`).
+
+1. Download `ai-phone-apk` (a zip) on the phone, or on a computer and send it to the phone.
+2. Open the zip in the Files app and tap `app-debug.apk`.
+3. Allow "Install unknown apps" for that app when asked, then Install.
+4. Open **AI Phone**, paste your Claude API key, press Save and allow the permissions.
+
+## Run it from Android Studio (for development)
 
 You need: a computer with [Android Studio](https://developer.android.com/studio), an Android phone
 (Android 10 or newer) with a SIM, a USB cable, and a Claude API key from https://platform.claude.com.
